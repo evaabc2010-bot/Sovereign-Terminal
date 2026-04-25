@@ -1,0 +1,40 @@
+[
+    {
+        "id": "TRADE_1775155176",
+        "project": "pio-ne-er/Solana-Meteora-Alpha-Vault-Stealth-Bundler",
+        "entry_date": "02/04 20:39",
+        "entry_price": 185.0,
+        "current_price": 185.0,
+        "status": "OPEN",
+        "pnl_pct": 0.0
+    },
+    {
+        "id": "TRADE_1775302979",
+        "project": "pio-ne-er/Solana-Meteora-Alpha-Vault-Stealth-Bundler",
+        "entry_date": "04/04 13:42",
+        "entry_price": 185.0,
+        "current_price": 185.0,
+        "status": "OPEN",
+        "pnl_pct": 0.0
+    },
+    {
+        "id": "TRADE_1775393404",
+        "project": "pio-ne-er/Solana-Meteora-Alpha-Vault-Stealth-Bundler",
+        "entry_date": "05/04 14:50",
+        "entry_price": 185.0,
+        "current_price": 185.0,
+        "status": "OPEN",
+        "pnl_pct": 0.0
+    },
+    {
+        "id": 4,
+        "project": "pio-ne-er/Solana-Meteora-DAMM-V2-Alpha-Vault-Stealth-Bundler",
+        "score": 80,
+        "entry_price": 185.0,
+        "current_price": 185.0,
+        "entry_time": "2026-04-11 15:28:56",
+        "status": "OPEN",
+        "size_eur": 20.0,
+        "pnl_pct": 0.0
+    }
+]
